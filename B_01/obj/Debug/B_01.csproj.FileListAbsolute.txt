@@ -1,0 +1,6 @@
+C:\Users\victo\Desktop\Bibliotecas\B_01\bin\Debug\B_01.dll
+C:\Users\victo\Desktop\Bibliotecas\B_01\bin\Debug\B_01.pdb
+C:\Users\victo\Desktop\Bibliotecas\B_01\obj\Debug\B_01.csproj.AssemblyReference.cache
+C:\Users\victo\Desktop\Bibliotecas\B_01\obj\Debug\B_01.csproj.CoreCompileInputs.cache
+C:\Users\victo\Desktop\Bibliotecas\B_01\obj\Debug\B_01.dll
+C:\Users\victo\Desktop\Bibliotecas\B_01\obj\Debug\B_01.pdb
